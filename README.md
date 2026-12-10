@@ -144,7 +144,7 @@ Architecture for krew
 #### Default value
 
 ```YAML
-krew_release_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+krew_release_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'arm', 'armv6l': 'arm', 'armv7l': 'arm', 'ppc64le': 'ppc64le'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### krew_release_download
