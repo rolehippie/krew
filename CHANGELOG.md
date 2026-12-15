@@ -1,5 +1,57 @@
 # Changelog
 
+## [2.7.0](https://github.com/rolehippie/krew/compare/v2.6.0...v2.7.0) (2026-12-15)
+
+* automated release update [skip ci] ([99c198a](https://github.com/rolehippie/krew/commit/99c198a9cb7dbb71ae395913d992e05b80ee791f))
+* automated release update [skip ci] ([c2bf7b9](https://github.com/rolehippie/krew/commit/c2bf7b90dd86c45bdb0c5b8ad5f21c517103b407))
+* automated release update [skip ci] ([1f189d4](https://github.com/rolehippie/krew/commit/1f189d45617c590db24831f63ac660bca7ab3b95))
+* automated release update [skip ci] ([0984c9b](https://github.com/rolehippie/krew/commit/0984c9be0747d42953ade8a8e24714bb34f10c7b))
+* automated release update [skip ci] ([a6d0f5c](https://github.com/rolehippie/krew/commit/a6d0f5c9228cede2bc9bf6521cd8d75922233661))
+* automated release update [skip ci] ([fea5a1c](https://github.com/rolehippie/krew/commit/fea5a1ca2fe2e3bef99886749de2f52a44bfa1de))
+* automated release update [skip ci] ([ee0f326](https://github.com/rolehippie/krew/commit/ee0f326c18d95115070d746d1113275259881419))
+* automated release update [skip ci] ([16c57e5](https://github.com/rolehippie/krew/commit/16c57e5b659475d4ea2b183b27dc26c1b38f3c66))
+* automated release update [skip ci] ([6daebb6](https://github.com/rolehippie/krew/commit/6daebb6cfb6a8f6f32e98509d3504ae50449cb65))
+* automated release update [skip ci] ([e0cea83](https://github.com/rolehippie/krew/commit/e0cea8345ebda3bc876f1f5b637b08ff227734bd))
+* automated release update [skip ci] ([daafa1c](https://github.com/rolehippie/krew/commit/daafa1c258bff512e422c49673dcf4f47808ebbc))
+* automated release update [skip ci] ([6bba792](https://github.com/rolehippie/krew/commit/6bba79291fda66ece6f4bcc59a9091460e1b1048))
+* automated release update [skip ci] ([bc54932](https://github.com/rolehippie/krew/commit/bc54932969a141a11e86dfda6dbfde9aa35afa12))
+
+### Features
+
+* extend arch detection list to all available values ([284c4d7](https://github.com/rolehippie/krew/commit/284c4d756a832e8a3b00a579c5a2be409879a828))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.21.4 ([#59](https://github.com/rolehippie/krew/issues/59)) ([8bc22a7](https://github.com/rolehippie/krew/commit/8bc22a70b4babc1f443246bc37b687dddd0d638d))
+* **mise:** update dependency pipx:ansible-core to v2.21.5 ([#67](https://github.com/rolehippie/krew/issues/67)) ([183b662](https://github.com/rolehippie/krew/commit/183b662653611f888f6ff05e4eed87f207cee545))
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#78](https://github.com/rolehippie/krew/issues/78)) ([02dea24](https://github.com/rolehippie/krew/commit/02dea24b67bfe3f80107bcea976dca48639e9369))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#85](https://github.com/rolehippie/krew/issues/85)) ([1c2aa02](https://github.com/rolehippie/krew/commit/1c2aa027e4a6cfab961844c1df1c90714bf4c9dd))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.2 ([#61](https://github.com/rolehippie/krew/issues/61)) ([d9b2196](https://github.com/rolehippie/krew/commit/d9b219645ddeb97dae527fc6e35e4f8f3a580076))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.3 ([#68](https://github.com/rolehippie/krew/issues/68)) ([05f954d](https://github.com/rolehippie/krew/commit/05f954d1f026cdb07c44098cb31d84d4594a514b))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#76](https://github.com/rolehippie/krew/issues/76)) ([064717e](https://github.com/rolehippie/krew/commit/064717e5d6228c40b8eafa74fee906f6c130f825))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#81](https://github.com/rolehippie/krew/issues/81)) ([436a2af](https://github.com/rolehippie/krew/commit/436a2af605c02303752cc12e1b3a05f5acb0ed6a))
+* **mise:** update dependency pipx:ansible-lint to v26.10.0 ([#69](https://github.com/rolehippie/krew/issues/69)) ([dffe711](https://github.com/rolehippie/krew/commit/dffe711f8ec759ab37499189988dceb91613fcfd))
+* **mise:** update dependency pipx:ansible-lint to v26.10.1 ([#71](https://github.com/rolehippie/krew/issues/71)) ([cfa5772](https://github.com/rolehippie/krew/commit/cfa5772d34d709e5604d045fae4df0b3fd505eba))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#79](https://github.com/rolehippie/krew/issues/79)) ([24ff9b4](https://github.com/rolehippie/krew/commit/24ff9b4e0e01a8de9e17643ae8198d25959b785f))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#82](https://github.com/rolehippie/krew/issues/82)) ([6a4101c](https://github.com/rolehippie/krew/commit/6a4101ccd2153ebb41e85b0d5a1fceda718e5c13))
+* **mise:** update dependency pipx:ansible-lint to v26.9.0 ([#62](https://github.com/rolehippie/krew/issues/62)) ([33a9b5b](https://github.com/rolehippie/krew/commit/33a9b5b8fef5f7db0fd13ee8739b570b879e05e0))
+* **mise:** update dependency pipx:molecule to v26.10.0 ([#70](https://github.com/rolehippie/krew/issues/70)) ([4f7b2d6](https://github.com/rolehippie/krew/commit/4f7b2d687f3a5e0462c832b411dedfb0c24c2e84))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#80](https://github.com/rolehippie/krew/issues/80)) ([893bb23](https://github.com/rolehippie/krew/commit/893bb23474fef772d136b2e4d93fec3d0d959efe))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#83](https://github.com/rolehippie/krew/issues/83)) ([2a363a5](https://github.com/rolehippie/krew/commit/2a363a570c930fc49efda813ef209d2386292696))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#87](https://github.com/rolehippie/krew/issues/87)) ([5a5c1d7](https://github.com/rolehippie/krew/commit/5a5c1d7fc4f6182fd79460b8e94135ed96b986ac))
+* **mise:** update dependency pipx:molecule to v26.9.0 ([#63](https://github.com/rolehippie/krew/issues/63)) ([e08a81c](https://github.com/rolehippie/krew/commit/e08a81c63c8af0537e0c0972b7135005c3d7b268))
+* **mise:** update dependency prek to v0.5.11 ([#77](https://github.com/rolehippie/krew/issues/77)) ([c3477cc](https://github.com/rolehippie/krew/commit/c3477cc393712bf94b20b22439c16c4d126c15f9))
+* **mise:** update dependency prek to v0.5.12 ([#84](https://github.com/rolehippie/krew/issues/84)) ([e2a970d](https://github.com/rolehippie/krew/commit/e2a970d6f041b789426d064473a69cc53a80405c))
+* **mise:** update dependency prek to v0.5.3 ([#60](https://github.com/rolehippie/krew/issues/60)) ([43d94ef](https://github.com/rolehippie/krew/commit/43d94ef2d943624858782e548027a83bfe0fb6db))
+* **mise:** update dependency prek to v0.5.4 ([#64](https://github.com/rolehippie/krew/issues/64)) ([37055bd](https://github.com/rolehippie/krew/commit/37055bd1bc31b07ef3269e820a861c1ad5e26b07))
+* **mise:** update dependency prek to v0.5.5 ([#66](https://github.com/rolehippie/krew/issues/66)) ([2e4f3b8](https://github.com/rolehippie/krew/commit/2e4f3b8a427826d9928abad2c1fb79b77fba2b74))
+* **mise:** update dependency prek to v0.5.6 ([#72](https://github.com/rolehippie/krew/issues/72)) ([67990a8](https://github.com/rolehippie/krew/commit/67990a884585ec041d6740c340e60c0117f4098e))
+* **mise:** update dependency prek to v0.5.7 ([#73](https://github.com/rolehippie/krew/issues/73)) ([3c4c8c9](https://github.com/rolehippie/krew/commit/3c4c8c92d4b455fe7015b8649edb5c45131ad232))
+* **mise:** update dependency prek to v0.5.9 ([#75](https://github.com/rolehippie/krew/issues/75)) ([3ee3b01](https://github.com/rolehippie/krew/commit/3ee3b0198e7ca49a4281a3d0daf70a0bb05fb9f9))
+* **mise:** update dependency prek to v0.6.0 ([#86](https://github.com/rolehippie/krew/issues/86)) ([76f853f](https://github.com/rolehippie/krew/commit/76f853ff4787c01fd23be96158ad4cfc3e763f55))
+* **mise:** update dependency prek to v0.6.1 ([#88](https://github.com/rolehippie/krew/issues/88)) ([7717d9e](https://github.com/rolehippie/krew/commit/7717d9e6028fc0e228df3c4bb459535ce457e09c))
+* **mise:** update node.js to v26 ([#74](https://github.com/rolehippie/krew/issues/74)) ([44388d8](https://github.com/rolehippie/krew/commit/44388d88467f45b42424a54a4ee1ca0f1a37d211))
+
 ## [2.6.0](https://github.com/rolehippie/krew/compare/v2.5.1...v2.6.0) (2026-09-07)
 
 ### Features
